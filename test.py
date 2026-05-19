@@ -42,3 +42,10 @@ print(text[::-1])
 print(text.zfill(10))
 print(text.rjust(10,"0"))
 
+
+
+a = []
+if a:
+    print("a is not empty")
+else:
+    print("a is empty")
