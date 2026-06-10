@@ -90,3 +90,4 @@ if not var7:
     print("arr is empty")
 else: 
     print("arr is not empty")
+
