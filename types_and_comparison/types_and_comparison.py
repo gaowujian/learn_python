@@ -93,3 +93,6 @@ num2 = 1000
 print(f"num1 = 1000, num2 = 1000")
 print(f"num1 == num2: {num1 == num2}")  # True
 print(f"num1 is num2: {num1 is num2}")  # 可能是 False！
+
+
+
